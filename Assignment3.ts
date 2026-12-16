@@ -45,9 +45,10 @@ let semester=[
         ["Computer Graphics",90]
     ]
 ];
-
+//Print Semester 3 - Subject 4 and Subject 5 Names.
 console.log("Semester 3 - Subject 4 Name:",semester[2][3][0]);
 console.log("Semester 3 - Subject 5 Name:",semester[2][4][0]);
 
+//Print Semester 5 - Subject 3 and Subject 6 marks
 console.log("Semester 5 - Subject 3 Marks:",semester[4][2][1]);
 console.log("Semester 5 - Subject 6 Marks:",semester[4][5][1]);
